@@ -1,0 +1,102 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #ff7e5f, #feb47b);
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 750px;
+  background: #fff;
+  margin: 50px auto;
+  padding: 20px 30px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+h2 {
+  text-align: center;
+  color: #333;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+  color: #555;
+  margin: 10px 0;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  transition: border 0.3s;
+}
+
+input:focus, select:focus, textarea:focus {
+  border-color: #3ebd17;
+  outline: none;
+}
+
+textarea {
+  resize: none;
+}
+
+button{
+  width: 100%;
+  margin-top: 20px;
+  padding: 12px;
+  background: #ff7e5f;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff9900;
+}
+
+.extras{
+  margin-top: 10px;
+}
+
+.extras label {
+  font-weight: normal;
+  display: flex;
+  align-items: center;
+}
+
+.extras input {
+  width: auto;
+  margin-right: 10px;
+}
+
+.cardapio table{
+width: 100%;
+border-collapse: collapse;
+font-family: sans-serif;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+border-radius: 8px;
+overflow: hidden;
+text-align: left;
+}
+
+.contato {
+  width: 98%;
+    text-align: center;
+    background: #f5f5f5;
+    padding: 15px;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}

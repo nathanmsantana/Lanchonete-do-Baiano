@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanchonete do Baiano👌</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+    <h1>🍔 Lanchonete do Baiano 🍔</h1>
+    <h2>Os melhores lanches de São Paulo📈</h2>
+
+    <h2>Cardápio:</h2>
+    <div class="cardapio">
+    <table>
+        <thead>
+            <tr>
+
+        <th>Produto:</th>
+        <th>Descrição:</th>
+        <th>Preço:</th>
+
+        </tr>
+
+        <tr>
+     <td>X-Guloso 🍔</td>
+     <td>Hámburguer com 3 carnes</td>
+     <td>R$24,90</td>
+     </tr>
+
+     <tr>
+<td>Pizza 🍕</td>
+<td>Calabresa com Queijo</td>
+<td>R$49,90</td>
+     </tr>
+
+     <tr>
+
+        <td>Batata Fria🍟</td>
+        <td>Porção de 300g</td>
+        <td>R$14,90</td>
+
+     </tr>
+     <tr>
+
+<td>Refrigerante🥤</td>
+<td>Latinha de 350ml</td>
+<td>R$7,90</td>
+
+     </tr>
+     <tr>
+<td>Sorvete🍧</td>
+<td>Sorvete de Morango</td>
+<td>R$3,90</td>
+     </tr>
+     </thead>
+     </table>
+    </div>
+
+     <h2>Área de pedido:</h2>
+
+         <label for="Nome">👨Nome:</label>
+        <input type="text" id="Nome" required>
+
+        <label for="cpf">👤CPF(opcional):</label>
+        <input type="number" id="cpf">
+
+         <label for="telefone">☎️Telefone:</label>
+        <input type="number" id="telefone"required>
+
+    <label for="Produto">Pedido:</label> 
+
+<select id="Produto">
+
+<option>X-Guloso🍔 - R$24,90</option>
+<option>Pizza🍕 - R$49,90</option>
+<option>Batata Frita🍟 - R$14,90</option>
+<option>Refrigerante🥤 - R$7,90</option>
+<option>Sorvete🍧 - R$3,90</option>
+</select>
+
+<label for="Quantidade">Quantidade:</label>
+<input type="number" id="Quantidade" min="1" value="10">
+
+<label for="observações">Observações sobre o pedido:</label>
+<textarea id="observações" rows="4" placeholder="Detalhes sobre o pedido..."></textarea>
+
+<div class="extras">
+        <h2>Extras:</h2>
+ <input type="checkbox" id="Extras1"> Queijo extra 🧀
+<br>
+ <input type="checkbox" id="Extras2"> Molho Especial🌶️🫑
+ <br>
+ <input type="checkbox" id="Extras3"> Catupiry🧂
+ <br>
+ <input type="checkbox" id="Extras4">Cheedar 🧀
+ <br>
+        </select>
+        </div>
+        <h2>Retirar pedido:</h2>
+        <label for="retirar">Retirar:</label>
+
+        <select id="retirar" required>
+<option>Retirar no local 🏪</option>
+<option>Entregar 🚚</option>
+        </select>
+
+        <label for="endereço">🗺️Endereço:</label>
+        <input type="endereço" id="endereço">
+
+        <h2>Pagamento:</h2>
+
+        <label for="pagamento">💵Forma de pagamento:</label> 
+
+<select id="pagamento" required>
+
+<option>💳Cartão de crédito</option>
+<option>💵Dinheiro</option>
+<option>📱PIX</option>
+</select>
+
+        <br><br>
+
+        <button type="submit">Finalizar o pedido</button>
+        <button type="submit">Cancelar</button>
+
+        </form>
+
+
+</main>
+
+<div class="contato">
+
+           <aside class="contato">
+            <h2>🗓️Horário de funcionamento:</h2>
+            <p>Segunda a Sexta: 08:00 - 22:00</p>
+            <p>Sábado e Domingo: 10:00 - 23:00</p>
+            <h2>Contato:</h2>
+            <p>📞Telefone da lanchonete: +55 (11) 1234-5678</p>
+            <p>✉️Email: lanchonetedobaiano@gmail.com</p>
+    </aside>
+</div>
+</body>
+</html>
